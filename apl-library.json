@@ -1,20 +1,20 @@
 {
-  "name": "sortedcollections",
-  "package": "sortedcollections",
-  "version": "1.0.0",
-  "title": "مكتبة sortedcollections — مكتبة sortedcollections للغة APL للغة APL",
-  "description": "مكتبة sortedcollections للغة APL. كلمات عربية للغة APL تلف حزمة sortedcollections.",
-  "entry": "sortedcollections_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sortedcollections"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sortedcollections"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sortedcollections"
+ "name": "sortedcollections",
+ "package": "sortedcollections",
+ "version": "1.0.0",
+ "title": "مكتبة sortedcollections للغة APL",
+ "description": "مكتبة sortedcollections للغة APL. كلمات عربية للغة APL تلف حزمة sortedcollections.",
+ "entry": "sortedcollections_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sortedcollections"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sortedcollections"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sortedcollections"
 }
